@@ -22,7 +22,7 @@ export default function ContactSection() {
     },
   };
 
-  
+
   return (
     <motion.section
       initial={{ opacity: 0, y: 20 }}
@@ -76,7 +76,7 @@ export default function ContactSection() {
         </motion.h2>
         <motion.p
           variants={itemVariants}
-          className="text-[0.95rem] md:text-base max-w-md leading-relaxed pb-4"
+          className="text-[0.95rem] md:text-base max-w-xl leading-relaxed pb-4"
         >
           Can’t find the answer you’re looking for? Please chat to our friendly
           team.
